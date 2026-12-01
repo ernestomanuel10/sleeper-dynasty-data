@@ -192,15 +192,15 @@
     "round": 2,
     "season": "2027",
     "roster_id": 7,
-    "owner_id": 2,
-    "previous_owner_id": 7
+    "owner_id": 10,
+    "previous_owner_id": 2
   },
   {
     "round": 3,
     "season": "2027",
     "roster_id": 7,
-    "owner_id": 10,
-    "previous_owner_id": 4
+    "owner_id": 2,
+    "previous_owner_id": 10
   },
   {
     "round": 1,
@@ -221,6 +221,13 @@
     "season": "2027",
     "roster_id": 10,
     "owner_id": 1,
+    "previous_owner_id": 10
+  },
+  {
+    "round": 4,
+    "season": "2027",
+    "roster_id": 10,
+    "owner_id": 2,
     "previous_owner_id": 10
   },
   {

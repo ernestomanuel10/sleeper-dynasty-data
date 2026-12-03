@@ -101,12 +101,12 @@
       "10218",
       "10232",
       "11292",
+      "11648",
       "12489",
       "13403",
       "13404",
       "13437",
       "1479",
-      "260",
       "3198",
       "3214",
       "3294",
@@ -145,7 +145,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 9,
       "wins": 8
     },
     "starters": [
@@ -176,6 +176,7 @@
     "owner_id": "1129150156781285376",
     "player_map": null,
     "players": [
+      "11562",
       "11581",
       "11584",
       "11586",
@@ -192,10 +193,10 @@
       "12527",
       "13276",
       "13288",
+      "13322",
       "13338",
       "13582",
       "4017",
-      "4035",
       "4881",
       "5859",
       "5892",
@@ -225,19 +226,19 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 6,
+      "waiver_position": 8,
       "wins": 4
     },
     "starters": [
       "12494",
-      "11586",
       "11584",
-      "11635",
+      "11586",
       "11632",
+      "6801",
       "8110",
       "12514",
-      "6801",
-      "12481"
+      "11635",
+      "11562"
     ],
     "taxi": [
       "12516",
@@ -351,9 +352,9 @@
       "13394",
       "13411",
       "13424",
+      "4972",
       "5857",
       "5927",
-      "6130",
       "6790",
       "6804",
       "6813",
@@ -363,6 +364,7 @@
       "9488"
     ],
     "reserve": [
+      "11610",
       "5927"
     ],
     "roster_id": 5,
@@ -378,7 +380,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 10,
       "wins": 9
     },
     "starters": [
@@ -456,7 +458,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 7,
+      "waiver_position": 6,
       "wins": 2
     },
     "starters": [
@@ -467,7 +469,7 @@
       "13279",
       "5844",
       "12533",
-      "8134",
+      "5850",
       "4943"
     ],
     "taxi": [
@@ -531,7 +533,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 9,
+      "waiver_position": 7,
       "wins": 4
     },
     "starters": [

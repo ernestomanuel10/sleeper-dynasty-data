@@ -12,12 +12,12 @@
     "adds": {
       "6130": 5
     },
-    "drops": {
-      "12491": 5
-    },
     "consenter_ids": [
       5
     ],
+    "drops": {
+      "12491": 5
+    },
     "roster_ids": [
       5
     ],
@@ -37,10 +37,10 @@
     "adds": {
       "9506": 1
     },
-    "drops": null,
     "consenter_ids": [
       1
     ],
+    "drops": null,
     "roster_ids": [
       1
     ],
@@ -58,12 +58,12 @@
     "creator": "1052357736794574848",
     "transaction_id": "1434206940027682816",
     "adds": null,
-    "drops": {
-      "12496": 1
-    },
     "consenter_ids": [
       1
     ],
+    "drops": {
+      "12496": 1
+    },
     "roster_ids": [
       1
     ],
@@ -83,12 +83,12 @@
     "adds": {
       "11562": 3
     },
-    "drops": {
-      "4035": 3
-    },
     "consenter_ids": [
       3
     ],
+    "drops": {
+      "4035": 3
+    },
     "roster_ids": [
       3
     ],

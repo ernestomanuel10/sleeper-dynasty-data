@@ -3,100 +3,100 @@
     "roster_id": 9,
     "owner_id": "1120476524852920320",
     "display_name": "carlosvazquez5",
-    "wins": 11,
+    "wins": 12,
     "losses": 1,
     "ties": 0,
-    "points_for": 1757.04,
-    "points_against": 1419.76
+    "points_for": 1869.2,
+    "points_against": 1519.86
   },
   {
     "roster_id": 5,
     "owner_id": "1208152663028408320",
     "display_name": "elgato0405",
     "wins": 9,
-    "losses": 3,
+    "losses": 4,
     "ties": 0,
-    "points_for": 1959.72,
-    "points_against": 1525.86
+    "points_for": 2071.14,
+    "points_against": 1673.56
   },
   {
     "roster_id": 2,
     "owner_id": "1129228562780921856",
     "display_name": "joaquinpando3",
-    "wins": 8,
+    "wins": 9,
     "losses": 4,
     "ties": 0,
-    "points_for": 1861.36,
-    "points_against": 1474.38
+    "points_for": 1989.8,
+    "points_against": 1565.54
   },
   {
     "roster_id": 4,
     "owner_id": "1129149316393791488",
     "display_name": "ruloelcomeculo",
     "wins": 7,
-    "losses": 5,
+    "losses": 6,
     "ties": 0,
-    "points_for": 1667.92,
-    "points_against": 1632.24
+    "points_for": 1798.64,
+    "points_against": 1772.54
   },
   {
     "roster_id": 8,
     "owner_id": "997228165233750016",
     "display_name": "NicoMunera",
     "wins": 7,
-    "losses": 5,
+    "losses": 6,
     "ties": 0,
-    "points_for": 1516.74,
-    "points_against": 1403.36
+    "points_for": 1607.9,
+    "points_against": 1531.8
   },
   {
     "roster_id": 1,
     "owner_id": "1052357736794574848",
     "display_name": "xxernestitoxx",
     "wins": 5,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1649.84,
-    "points_against": 1746.18
+    "points_for": 1749.94,
+    "points_against": 1858.34
   },
   {
     "roster_id": 7,
     "owner_id": "1129149483712966656",
     "display_name": "Marianojmarina",
-    "wins": 4,
+    "wins": 5,
     "losses": 8,
     "ties": 0,
-    "points_for": 1515.82,
-    "points_against": 1725.4
+    "points_for": 1663.52,
+    "points_against": 1836.82
   },
   {
     "roster_id": 3,
     "owner_id": "1129150156781285376",
     "display_name": "Alejandrolongo",
     "wins": 4,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 1474.3,
-    "points_against": 1621.76
+    "points_for": 1578.94,
+    "points_against": 1737.68
   },
   {
     "roster_id": 10,
     "owner_id": "1129150730113343488",
     "display_name": "ELSACA",
-    "wins": 3,
+    "wins": 4,
     "losses": 9,
     "ties": 0,
-    "points_for": 1245.02,
-    "points_against": 1712.5
+    "points_for": 1360.94,
+    "points_against": 1817.14
   },
   {
     "roster_id": 6,
     "owner_id": "1259973024686288896",
     "display_name": "ManRobert23",
-    "wins": 2,
+    "wins": 3,
     "losses": 10,
     "ties": 0,
-    "points_for": 1327.6,
-    "points_against": 1713.92
+    "points_for": 1467.9,
+    "points_against": 1844.64
   }
 ]

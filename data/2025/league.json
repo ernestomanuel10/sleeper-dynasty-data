@@ -66,10 +66,10 @@
   "avatar": null,
   "company_id": null,
   "league_id": "1256661729216057344",
-  "sport": "nfl",
-  "season_type": "regular",
-  "season": "2025",
   "shard": 706,
+  "season": "2025",
+  "season_type": "regular",
+  "sport": "nfl",
   "scoring_settings": {
     "sack": 1.0,
     "fgm_40_49": 4.0,

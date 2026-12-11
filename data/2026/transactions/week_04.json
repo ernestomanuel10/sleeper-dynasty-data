@@ -442,16 +442,16 @@
     "draft_picks": [
       {
         "round": 2,
-        "league_id": null,
         "season": "2027",
+        "league_id": null,
         "roster_id": 3,
         "owner_id": 5,
         "previous_owner_id": 3
       },
       {
         "round": 4,
-        "league_id": null,
         "season": "2027",
+        "league_id": null,
         "roster_id": 3,
         "owner_id": 5,
         "previous_owner_id": 3
@@ -494,16 +494,16 @@
     "draft_picks": [
       {
         "round": 1,
-        "league_id": null,
         "season": "2027",
+        "league_id": null,
         "roster_id": 3,
         "owner_id": 10,
         "previous_owner_id": 3
       },
       {
         "round": 1,
-        "league_id": null,
         "season": "2028",
+        "league_id": null,
         "roster_id": 3,
         "owner_id": 10,
         "previous_owner_id": 3

@@ -6,7 +6,10 @@
     "division_1": "Western Conference",
     "division_2": "Eastern Conference",
     "keeper_deadline": "0",
-    "latest_league_winner_roster_id": "2"
+    "latest_league_winner_roster_id": "2",
+    "trophy_winner": "winner3",
+    "trophy_winner_background": "fireworks",
+    "trophy_winner_banner_text": "FUCKING CHAMPION"
   },
   "settings": {
     "best_ball": 0,

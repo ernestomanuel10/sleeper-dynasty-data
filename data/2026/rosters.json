@@ -103,13 +103,13 @@
       "11648",
       "11729",
       "12489",
+      "12499",
       "12787",
       "13403",
       "13404",
       "13437",
       "13670",
       "1479",
-      "2307",
       "3198",
       "3214",
       "3294",
@@ -142,7 +142,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 8,
+      "waiver_position": 10,
       "wins": 9
     },
     "starters": [
@@ -301,7 +301,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 8
     },
     "starters": [
@@ -682,7 +682,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 0,
-      "waiver_position": 10,
+      "waiver_position": 9,
       "wins": 13
     },
     "starters": [

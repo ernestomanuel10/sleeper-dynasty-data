@@ -115,8 +115,8 @@
   },
   "season": "2026",
   "season_type": "regular",
-  "shard": 579,
   "sport": "nfl",
+  "shard": 579,
   "last_message_id": "1441533403085180928",
   "draft_id": "1312063648406986752",
   "last_author_avatar": null,
@@ -155,9 +155,9 @@
     "BN",
     "BN"
   ],
+  "group_id": null,
   "bracket_id": 1438822834024513536,
   "bracket_overrides_id": null,
-  "group_id": null,
   "loser_bracket_id": 1438822834028707840,
   "loser_bracket_overrides_id": null,
   "total_rosters": 10

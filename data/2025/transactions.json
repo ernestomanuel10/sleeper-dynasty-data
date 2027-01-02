@@ -11,8 +11,8 @@
       "seq": 1
     },
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1271344997261647872",
     "adds": {
       "8698": 3
@@ -35,8 +35,8 @@
     "created": 1757469958318,
     "settings": null,
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [],
+    "creator": "1129228562780921856",
     "transaction_id": "1271324785841811456",
     "adds": null,
     "consenter_ids": [
@@ -59,8 +59,8 @@
     "created": 1757469898416,
     "settings": null,
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [],
+    "creator": "1129228562780921856",
     "transaction_id": "1271324534594609152",
     "adds": null,
     "consenter_ids": [
@@ -85,7 +85,6 @@
       "is_counter": 1
     },
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [
       {
         "round": 2,
@@ -96,6 +95,7 @@
         "previous_owner_id": 2
       }
     ],
+    "creator": "1129228562780921856",
     "transaction_id": "1271320994685911040",
     "adds": {
       "5848": 2,
@@ -124,8 +124,8 @@
     "created": 1757456357355,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1271267739268292608",
     "adds": null,
     "consenter_ids": [
@@ -148,8 +148,8 @@
     "created": 1757456339590,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1271267664752279552",
     "adds": null,
     "consenter_ids": [
@@ -172,7 +172,6 @@
     "created": 1757454367381,
     "settings": null,
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [
       {
         "round": 2,
@@ -183,6 +182,7 @@
         "previous_owner_id": 5
       }
     ],
+    "creator": "1052357736794574848",
     "transaction_id": "1271259392712396800",
     "adds": {
       "2216": 1,
@@ -215,8 +215,8 @@
       "seq": 2
     },
     "leg": 1,
-    "creator": "1208152663028408320",
     "draft_picks": [],
+    "creator": "1208152663028408320",
     "transaction_id": "1271203337487781888",
     "adds": {
       "8125": 5
@@ -239,8 +239,8 @@
     "created": 1757429203094,
     "settings": null,
     "leg": 1,
-    "creator": "1208152663028408320",
     "draft_picks": [],
+    "creator": "1208152663028408320",
     "transaction_id": "1271153846042783744",
     "adds": null,
     "consenter_ids": [
@@ -263,7 +263,6 @@
     "created": 1757428598561,
     "settings": null,
     "leg": 1,
-    "creator": "1208152663028408320",
     "draft_picks": [
       {
         "round": 1,
@@ -274,6 +273,7 @@
         "previous_owner_id": 5
       }
     ],
+    "creator": "1208152663028408320",
     "transaction_id": "1271151310443401216",
     "adds": {
       "11604": 5,
@@ -308,8 +308,8 @@
       "seq": 0
     },
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [],
+    "creator": "1129228562780921856",
     "transaction_id": "1270538887164342272",
     "adds": {
       "8125": 2
@@ -334,8 +334,8 @@
     "created": 1757129326220,
     "settings": null,
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [],
+    "creator": "1052357736794574848",
     "transaction_id": "1269896071270633472",
     "adds": {
       "1426": 1
@@ -358,8 +358,8 @@
     "created": 1757129314166,
     "settings": null,
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [],
+    "creator": "1052357736794574848",
     "transaction_id": "1269896020712497152",
     "adds": null,
     "consenter_ids": [
@@ -382,8 +382,8 @@
     "created": 1757029708804,
     "settings": null,
     "leg": 1,
-    "creator": "997228165233750016",
     "draft_picks": [],
+    "creator": "997228165233750016",
     "transaction_id": "1269478245544239104",
     "adds": null,
     "consenter_ids": [
@@ -406,8 +406,8 @@
     "created": 1757029689607,
     "settings": null,
     "leg": 1,
-    "creator": "997228165233750016",
     "draft_picks": [],
+    "creator": "997228165233750016",
     "transaction_id": "1269478165026181122",
     "adds": null,
     "consenter_ids": [
@@ -430,8 +430,8 @@
     "created": 1756955000822,
     "settings": null,
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [],
+    "creator": "1129228562780921856",
     "transaction_id": "1269164897552306176",
     "adds": {
       "5185": 2
@@ -460,8 +460,8 @@
       "seq": 0
     },
     "leg": 1,
-    "creator": "1129149316393791488",
     "draft_picks": [],
+    "creator": "1129149316393791488",
     "transaction_id": "1269099948276727809",
     "adds": {
       "11600": 4
@@ -486,8 +486,8 @@
     "created": 1756833259332,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1268654276733849600",
     "adds": {
       "6943": 3
@@ -516,8 +516,8 @@
       "seq": 0
     },
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [],
+    "creator": "1052357736794574848",
     "transaction_id": "1268635807149731840",
     "adds": {
       "2309": 1
@@ -540,8 +540,8 @@
     "created": 1756828716846,
     "settings": null,
     "leg": 1,
-    "creator": "1129149316393791488",
     "draft_picks": [],
+    "creator": "1129149316393791488",
     "transaction_id": "1268635224170840064",
     "adds": null,
     "consenter_ids": [
@@ -564,8 +564,8 @@
     "created": 1756828448272,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1268634097689821184",
     "adds": null,
     "consenter_ids": [
@@ -590,7 +590,6 @@
       "is_counter": 1
     },
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [
       {
         "round": 1,
@@ -609,6 +608,7 @@
         "previous_owner_id": 3
       }
     ],
+    "creator": "1052357736794574848",
     "transaction_id": "1268632857379614720",
     "adds": {
       "11635": 3,
@@ -639,8 +639,8 @@
     "created": 1756826008458,
     "settings": null,
     "leg": 1,
-    "creator": "1129149483712966656",
     "draft_picks": [],
+    "creator": "1129149483712966656",
     "transaction_id": "1268623864368222208",
     "adds": null,
     "consenter_ids": [
@@ -663,8 +663,8 @@
     "created": 1756825988938,
     "settings": null,
     "leg": 1,
-    "creator": "1129149483712966656",
     "draft_picks": [],
+    "creator": "1129149483712966656",
     "transaction_id": "1268623782495399936",
     "adds": null,
     "consenter_ids": [
@@ -687,8 +687,8 @@
     "created": 1756825979078,
     "settings": null,
     "leg": 1,
-    "creator": "1129149483712966656",
     "draft_picks": [],
+    "creator": "1129149483712966656",
     "transaction_id": "1268623741139558400",
     "adds": null,
     "consenter_ids": [
@@ -711,8 +711,8 @@
     "created": 1756825970016,
     "settings": null,
     "leg": 1,
-    "creator": "1129149483712966656",
     "draft_picks": [],
+    "creator": "1129149483712966656",
     "transaction_id": "1268623703130783744",
     "adds": null,
     "consenter_ids": [
@@ -735,8 +735,8 @@
     "created": 1756825542397,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1268621909566701568",
     "adds": null,
     "consenter_ids": [
@@ -759,8 +759,8 @@
     "created": 1756823161916,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1268611925105704960",
     "adds": null,
     "consenter_ids": [
@@ -783,8 +783,8 @@
     "created": 1756821869175,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1268606502956957696",
     "adds": null,
     "consenter_ids": [
@@ -807,8 +807,8 @@
     "created": 1756743605271,
     "settings": null,
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [],
+    "creator": "1052357736794574848",
     "transaction_id": "1268278240347172864",
     "adds": null,
     "consenter_ids": [
@@ -831,8 +831,8 @@
     "created": 1756479050371,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1267168616671879168",
     "adds": {
       "4234": 10
@@ -855,8 +855,8 @@
     "created": 1756390919270,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1266798968046637056",
     "adds": {
       "8147": 3
@@ -881,8 +881,8 @@
     "created": 1756389618453,
     "settings": null,
     "leg": 1,
-    "creator": "1129150156781285376",
     "draft_picks": [],
+    "creator": "1129150156781285376",
     "transaction_id": "1266793512024678400",
     "adds": {
       "8123": 3
@@ -905,8 +905,8 @@
     "created": 1756389337165,
     "settings": null,
     "leg": 1,
-    "creator": "1129228562780921856",
     "draft_picks": [],
+    "creator": "1129228562780921856",
     "transaction_id": "1266792332217307136",
     "adds": null,
     "consenter_ids": [
@@ -929,8 +929,8 @@
     "created": 1756343910236,
     "settings": null,
     "leg": 1,
-    "creator": "1052357736794574848",
     "draft_picks": [],
+    "creator": "1052357736794574848",
     "transaction_id": "1266601797867274240",
     "adds": {
       "11435": 1
@@ -953,8 +953,8 @@
     "created": 1756343527846,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1266600194007388160",
     "adds": {
       "4171": 10
@@ -977,8 +977,8 @@
     "created": 1756343478948,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1266599988914307072",
     "adds": {
       "10219": 10
@@ -1001,8 +1001,8 @@
     "created": 1756343439726,
     "settings": null,
     "leg": 1,
-    "creator": "1129150730113343488",
     "draft_picks": [],
+    "creator": "1129150730113343488",
     "transaction_id": "1266599824401108993",
     "adds": {
       "12472": 10
@@ -1025,8 +1025,8 @@
     "created": 1756342919252,
     "settings": null,
     "leg": 1,
-    "creator": "1259973024686288896",
     "draft_picks": [],
+    "creator": "1259973024686288896",
     "transaction_id": "1266597641379139584",
     "adds": {
       "7496": 6
@@ -2524,10 +2524,10 @@
     "adds": {
       "11435": 1
     },
+    "drops": null,
     "consenter_ids": [
       1
     ],
-    "drops": null,
     "roster_ids": [
       1
     ],
@@ -2546,12 +2546,12 @@
     "creator": "1052357736794574848",
     "transaction_id": "1288987856739516416",
     "adds": null,
-    "consenter_ids": [
-      1
-    ],
     "drops": {
       "3161": 1
     },
+    "consenter_ids": [
+      1
+    ],
     "roster_ids": [
       1
     ],
@@ -2570,12 +2570,12 @@
     "creator": "1259973024686288896",
     "transaction_id": "1288162384933822464",
     "adds": null,
-    "consenter_ids": [
-      6
-    ],
     "drops": {
       "11643": 6
     },
+    "consenter_ids": [
+      6
+    ],
     "roster_ids": [
       6
     ],
@@ -2594,12 +2594,12 @@
     "creator": "1129150156781285376",
     "transaction_id": "1288118220342988800",
     "adds": null,
-    "consenter_ids": [
-      3
-    ],
     "drops": {
       "8698": 3
     },
+    "consenter_ids": [
+      3
+    ],
     "roster_ids": [
       3
     ],
@@ -2620,10 +2620,10 @@
     "adds": {
       "2307": 8
     },
+    "drops": null,
     "consenter_ids": [
       8
     ],
-    "drops": null,
     "roster_ids": [
       8
     ],
@@ -2648,10 +2648,10 @@
     "adds": {
       "9481": 9
     },
+    "drops": null,
     "consenter_ids": [
       9
     ],
-    "drops": null,
     "roster_ids": [
       9
     ],
@@ -2676,12 +2676,12 @@
     "adds": {
       "9481": 3
     },
-    "consenter_ids": [
-      3
-    ],
     "drops": {
       "6943": 3
     },
+    "consenter_ids": [
+      3
+    ],
     "roster_ids": [
       3
     ],
@@ -2700,12 +2700,12 @@
     "creator": "1052357736794574848",
     "transaction_id": "1291122612176424960",
     "adds": null,
-    "consenter_ids": [
-      1
-    ],
     "drops": {
       "1426": 1
     },
+    "consenter_ids": [
+      1
+    ],
     "roster_ids": [
       1
     ],
@@ -2726,12 +2726,12 @@
     "adds": {
       "3257": 1
     },
-    "consenter_ids": [
-      1
-    ],
     "drops": {
       "11199": 1
     },
+    "consenter_ids": [
+      1
+    ],
     "roster_ids": [
       1
     ],
@@ -2756,10 +2756,10 @@
     "adds": {
       "6271": 8
     },
+    "drops": null,
     "consenter_ids": [
       8
     ],
-    "drops": null,
     "roster_ids": [
       8
     ],
@@ -2778,12 +2778,12 @@
     "creator": "1259973024686288896",
     "transaction_id": "1289810238018441216",
     "adds": null,
-    "consenter_ids": [
-      6
-    ],
     "drops": {
       "7496": 6
     },
+    "consenter_ids": [
+      6
+    ],
     "roster_ids": [
       6
     ],
@@ -2804,10 +2804,10 @@
     "adds": {
       "6130": 1
     },
+    "drops": null,
     "consenter_ids": [
       1
     ],
-    "drops": null,
     "roster_ids": [
       1
     ],
@@ -2837,13 +2837,13 @@
     "adds": {
       "4943": 6
     },
+    "drops": {
+      "4943": 1
+    },
     "consenter_ids": [
       1,
       6
     ],
-    "drops": {
-      "4943": 1
-    },
     "roster_ids": [
       1,
       6
@@ -3412,12 +3412,12 @@
     "adds": {
       "8147": 1
     },
-    "consenter_ids": [
-      1
-    ],
     "drops": {
       "10235": 1
     },
+    "consenter_ids": [
+      1
+    ],
     "roster_ids": [
       1
     ],
@@ -3442,12 +3442,12 @@
     "adds": {
       "2306": 2
     },
-    "consenter_ids": [
-      2
-    ],
     "drops": {
       "4972": 2
     },
+    "consenter_ids": [
+      2
+    ],
     "roster_ids": [
       2
     ],
@@ -3472,10 +3472,10 @@
     "adds": {
       "8147": 7
     },
+    "drops": null,
     "consenter_ids": [
       7
     ],
-    "drops": null,
     "roster_ids": [
       7
     ],
@@ -3496,12 +3496,12 @@
     "adds": {
       "4972": 2
     },
-    "consenter_ids": [
-      2
-    ],
     "drops": {
       "7527": 2
     },
+    "consenter_ids": [
+      2
+    ],
     "roster_ids": [
       2
     ],
@@ -3522,10 +3522,10 @@
     "adds": {
       "5857": 9
     },
+    "drops": null,
     "consenter_ids": [
       9
     ],
-    "drops": null,
     "roster_ids": [
       9
     ],
@@ -3546,10 +3546,10 @@
     "adds": {
       "7585": 8
     },
+    "drops": null,
     "consenter_ids": [
       8
     ],
-    "drops": null,
     "roster_ids": [
       8
     ],
@@ -3568,12 +3568,12 @@
     "creator": "997228165233750016",
     "transaction_id": "1296994712707678208",
     "adds": null,
-    "consenter_ids": [
-      8
-    ],
     "drops": {
       "2306": 8
     },
+    "consenter_ids": [
+      8
+    ],
     "roster_ids": [
       8
     ],
@@ -3622,12 +3622,12 @@
     "adds": {
       "12487": 1
     },
-    "drops": {
-      "9482": 1
-    },
     "consenter_ids": [
       1
     ],
+    "drops": {
+      "9482": 1
+    },
     "roster_ids": [
       1
     ],
@@ -3696,10 +3696,10 @@
     "adds": {
       "12472": 1
     },
+    "drops": null,
     "consenter_ids": [
       1
     ],
-    "drops": null,
     "roster_ids": [
       1
     ],
